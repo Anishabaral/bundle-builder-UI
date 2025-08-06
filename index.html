@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bundle Builder</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h2 class="title">Buy 3 and Save 30%</h2>
+  <div class="container">
+    <div class="product-grid">
+      <!-- Product Cards -->
+      <div class="product-card" data-id="product1">
+        <img src="assets/Container.png" alt="Tie-Dye Lounge Set" />
+        <h4>Tie-Dye Lounge Set</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+
+      <div class="product-card" data-id="product2">
+        <img src="assets/Container1.png" alt="Sunburst Tracksuit" />
+        <h4>Sunburst Tracksuit</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+
+      <div class="product-card" data-id="product3">
+        <img src="assets/Container2.png" alt="Retro Red Streetwear" />
+        <h4>Retro Red Streetwear</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+
+      <div class="product-card" data-id="product4">
+        <img src="assets/Container3.png" alt="Urban Sportwear Combo" />
+        <h4>Urban Sportwear Combo</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+
+      <div class="product-card" data-id="product5">
+        <img src="assets/Container4.png" alt="Oversized Knit & Coat" />
+        <h4>Oversized Knit & Coat</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+
+      <div class="product-card" data-id="product6">
+        <img src="assets/Container5.png" alt="Chic Monochrome Blazer" />
+        <h4>Chic Monochrome Blazer</h4>
+        <p>$150.00</p>
+        <button class="add-btn">
+          <span class="btn-label">Add to Bundle</span>
+          <span class="action-icon"><span class="symbol">+</span><span class="tick-mark">✔</span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="bundle-sidebar">
+      <h2>Create a Bundle</h2>
+      <p>Add at  <strong>least 3</strong> products and <strong>Save 30%</strong>.</p>
+      <div class="progress-bar-container">
+        <div class="progress-bar"></div>
+      </div>
+
+      <!-- Empty slots vertically -->
+      <div class="bundle-boxes">
+        <div class="bundle-slot"></div>
+        <div class="bundle-slot"></div>
+        <div class="bundle-slot"></div>
+      </div>
+
+      <!-- Bundle Item List (optional if showing above) -->
+
+      <!-- Price Summary -->
+      <div class="summary">
+        <div class="summary-row">
+          <span>Discount</span>
+          <span class="discount-amount">$0.00</span>
+        </div>
+        <div class="summary-row">
+          <span>Subtotal</span>
+          <span class="subtotal-amount">$0.00</span>
+        </div>
+        <button class="cart-btn" disabled>
+          Add 3 Items to Proceed
+          <span class="tick-icon">➔</span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
